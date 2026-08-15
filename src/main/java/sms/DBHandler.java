@@ -64,6 +64,7 @@ public class DBHandler {
 	 */
 	static {
 		login = "root";
+		password = "YOUR_PASSWORD";
 		databaseUrl = "jdbc:mysql://localhost:3306/studentsdb";
 
 		studentsTable = "students";
